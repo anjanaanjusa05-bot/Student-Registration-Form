@@ -1,4 +1,4 @@
-1) aCREATE DATABASE registration_db;
+1) CREATE DATABASE registration_db;
 
 2) USE registration_db;
 
