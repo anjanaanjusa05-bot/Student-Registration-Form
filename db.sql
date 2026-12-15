@@ -1,8 +1,8 @@
-1) CREATE DATABASE registration_db;
+CREATE DATABASE registration_db;
 
-2) USE registration_db;
+USE registration_db;
 
-3) CREATE TABLE students (
+CREATE TABLE students (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100),
     department VARCHAR(50),
@@ -10,4 +10,4 @@
     message TEXT
 );
 
-4) SELECT * FROM students;
+SELECT * FROM students;
