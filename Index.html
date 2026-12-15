@@ -1,0 +1,31 @@
+<html>
+  <head>
+    <title>Registration form</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h2>Registration Form</h2>
+     <form name="myform" action="submit.php" method="POST" onsubmit="return validateForm()">
+      Name:<input type="text" name="name" required><br><br>
+      Department:
+        <input type="radio" name="department" value="CT">CT
+        <input type="radio" name="department" value="CE">CE
+        <input type="radio" name="department" value="ME">ME<br><br>
+      Semester:
+         <select name="semester">
+           <option value="">select</option>
+           <option value="S1">S1</option>
+           <option value="S2">S2</option>
+           <option value="S3">S3</option>
+           <option value="S4">S4</option>
+           <option value="S5">S5</option>
+           <option value="S6">S6</option>
+         </select><br><br>
+      Message:<br>
+         <textarea name="message" rows="4" cols="30"></textarea><br><br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+  </form>       
+      <script src="script.js"></script>
+  </body>
+</html>

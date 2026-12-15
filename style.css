@@ -1,0 +1,39 @@
+body
+{
+  font-family:arial;
+  background:lightblue;
+}
+h2
+{
+  color:darkblue;
+  text-align:center;
+}
+form
+{
+  background-color:white;
+  color:black;
+  border:5px solid black;
+  width:350px;
+  margin:auto;
+  padding:20px;
+}
+input[type="text"],select,textarea
+{
+  width:100%;
+  padding:8px;
+  box-sizing:border-box;
+}
+input[type="submit"]
+{
+  background-color:green;
+  color:white;
+  padding:10px;
+  border:none;
+}
+input[type="reset"]
+{
+  background-color:red;
+  color:white;
+  padding:10px;
+  border:none;
+}
