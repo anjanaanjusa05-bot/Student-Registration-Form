@@ -7,6 +7,7 @@ CREATE TABLE students (
     name VARCHAR(100),
     department VARCHAR(50),
     semester VARCHAR(10),
+    sgpa DECIMAL(4,2),
     message TEXT
 );
 
