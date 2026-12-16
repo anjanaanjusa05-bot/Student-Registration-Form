@@ -4,7 +4,7 @@ function validateForm()
   var department=document.myform.department.value;
   var semester=document.myform.semester.value;
   var sgpa = document.myform.sgpa.value;
-  if(name=="")
+  if(name.trim()=="")
   {
     alert("please enter your name");
     return false;
