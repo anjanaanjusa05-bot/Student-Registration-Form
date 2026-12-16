@@ -10,7 +10,7 @@
      $sql="insert into students(name,department,semester,sgpa,message) values('$name','$department','$semester','$sgpa','$message')";
      if(mysqli_query($conn,$sql))
      {
-       echo "Registration successfull";
+       echo "Registration successful";
      }
      else
      {
