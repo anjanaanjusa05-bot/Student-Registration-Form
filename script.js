@@ -24,6 +24,5 @@ function validateForm()
     alert("Please enter a valid SGPA between 0 and 10");
     return false;
   }
-    alert("Registration successful");
     return true;
   }
