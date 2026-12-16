@@ -5,8 +5,9 @@
      $name=$_POST['name'];
      $department=$_POST['department'];
      $semester=$_POST['semester'];
+     $sgpa=$_POST['sgpa'];
      $message=$_POST['message'];
-     $sql="insert into students(name,department,semester,message) values('$name','$department','$semester','$message')";
+     $sql="insert into students(name,department,semester,sgpa,message) values('$name','$department','$semester','$sgpa','$message')";
      if(mysqli_query($conn,$sql))
      {
        echo "Registration successfull";
