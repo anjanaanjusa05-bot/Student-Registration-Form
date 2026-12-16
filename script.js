@@ -3,6 +3,7 @@ function validateForm()
   var name=document.myform.name.value;
   var department=document.myform.department.value;
   var semester=document.myform.semester.value;
+  var sgpa = document.myform.sgpa.value;
   var message=document.myform.message.value;
   if(name=="")
   {
@@ -17,6 +18,11 @@ function validateForm()
   if(semester=="")
   {
     alert("please enter your semester");
+    return false;
+  }
+  if(sgpa == "" || sgpa < 0 || sgpa > 10)
+  {
+    alert("Please enter a valid SGPA between 0 and 10");
     return false;
   }
   if(message=="")
